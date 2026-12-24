@@ -1,21 +1,21 @@
 # Using it
 
-[Home](Home.md) | [Install](Install.md) | Using it | [Settings](Settings.md) | [With Gambits](With-Gambits.md) | [Troubleshooting](Troubleshooting.md) | [Changes](Changes.md)
+[Home](Home) | [Install](Install) | Using it | [Settings](Settings) | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
 The moving pictures are drawings by the add-on's own code, made outside the game. Names and monsters in them are made up.
 
 ## A first camp
 
-1. Call your mates. Load **CampRevamped** on **+ Add-ons** (see [Install](Install.md)).
+1. Call your mates. Load **CampRevamped** on **+ Add-ons** (see [Install](Install)).
 2. Stand where you want the camp and press **Set camp here**.
 3. Pull monsters yourself, or choose a mate as **Puller** and press **Start**.
 4. When you are done, press **Camp off**.
 
-![Set camp here: the mates walk to the spot and hold it](../media/set-a-camp.gif)
+![Set camp here: the mates walk to the spot and hold it](../media/camp-set.gif)
 
 ## The top of the page
 
-The title is **Camp**. The three dots at its right (tooltip **Settings**) open [the Camp settings](Settings.md). The settings icon in the top strip of the TantaSuite window is a different thing: it is for theme, size and motion.
+The title is **Camp**. The three dots at its right (tooltip **Settings**) open [the Camp settings](Settings). The settings icon in the top strip of the TantaSuite window is a different thing: it is for theme, size and motion.
 
 ## Buttons
 
@@ -32,23 +32,23 @@ Which buttons you see depends on the camp.
 
 **Pull my target** does not wait for HP or MP, and it ignores the pull levels, your monster list and **Avoid links**. The monster has to be alive, nobody else's, within the **Pull range** and reachable on foot.
 
-After a press the page first says what it is doing: "Setting camp...", "Starting the pulls...", "Pausing the pulls...", "Sending your puller...", "Moving camp..." or "Lifting camp...". Then it says what came of it. See [Troubleshooting](Troubleshooting.md).
+After a press the page first says what it is doing: "Setting camp...", "Starting the pulls...", "Pausing the pulls...", "Sending your puller...", "Moving camp..." or "Lifting camp...". Then it says what came of it. See [Troubleshooting](Troubleshooting).
 
 ### An evening at camp
 
-![Start, a pull, the fight, waiting for MP, the next pull, Pause](../media/an-evening-at-camp.gif)
+![Start, a pull, the fight, waiting for MP, the next pull, Pause](../media/camp-evening.gif)
 
 ### Pull my target
 
-![A press on Pull my target sends the puller for one monster while pulls are paused](../media/pull-my-target.gif)
+![A press on Pull my target sends the puller for one monster while pulls are paused](../media/camp-pull.gif)
 
 ### Move camp here and Camp off
 
-![The camp moves to the player, then Camp off sends the mates back](../media/move-and-camp-off.gif)
+![The camp moves to the player, then Camp off sends the mates back](../media/camp-move-and-off.gif)
 
 ## Puller
 
-![The Puller list with You and five mates; then a mate is the puller and Start appears](../media/choose-a-puller.gif)
+![The Puller list with You and five mates; then a mate is the puller and Start appears](../media/camp-puller.gif)
 
 **Puller** is a list: **You**, or one of the New mates who is not left out, shown as name, job and level. **A mate who is not here** means your saved puller is not in the list right now.
 
@@ -58,7 +58,7 @@ With **You** as puller there is no **Start**, **Pause** or **Pull my target**, a
 
 You see this with a camp set and a mate as puller.
 
-![The drop-down What to pull: two monsters are ticked, then Anything clears them](../media/what-to-pull.gif)
+![The drop-down What to pull: two monsters are ticked, then Anything clears them](../media/camp-what-to-pull.gif)
 
 A drop-down says what the puller goes for: "Anything of a good level", or the names of the monsters you chose.
 
@@ -75,11 +75,11 @@ The puller takes any of the monsters you chose, the nearest good one first.
 - You can pick at most 40 kinds.
 - The puller does not pick notorious monsters.
 - The list belongs to the camp. **Camp off** empties it.
-- To give your list an order, turn on **Priority** in [Settings](Settings.md).
+- To give your list an order, turn on **Priority** in [Settings](Settings).
 
 ## Who holds the camp
 
-![Portraits of five mates; a click leaves one out, another takes the mate back in](../media/who-holds-the-camp.gif)
+![Portraits of five mates; a click leaves one out, another takes the mate back in](../media/camp-portraits.gif)
 
 Each mate who is out has a portrait: the job picture, the name, main and support job, and what the mate does now. A gold frame means the mate holds the camp, or will when you set one. Click a portrait to leave a New mate out, or to take the mate in again. The choice is saved. If you leave out your puller, **Puller** goes back to **You**.
 
@@ -117,13 +117,13 @@ It says how the camp stands. "N pulls" counts the pulls sent since the camp was 
 | **Paused** / "Start: Aldo pulls. ..." | Press **Start** to begin. You also see this during a fight while pulls are paused. |
 | **Pulling** / "Aldo brings one. ..." | The puller is out. ("The puller" stands there when the name is not known.) |
 | **Fighting** / "2 pulls, 3 yalms from you" | The squad is fighting. |
-| "Waiting for ...", "Not pulling: ...", "Next pull at ..." | Why the next pull waits. See [Troubleshooting](Troubleshooting.md). |
+| "Waiting for ...", "Not pulling: ...", "Next pull at ..." | Why the next pull waits. See [Troubleshooting](Troubleshooting). |
 
 ## A window of its own
 
 The first icon at the top right of the TantaSuite window, **Pop out**, puts Camp in a window of its own. It stays open while you use another tab.
 
-![Camp in its own small window, ready and then fighting](../media/own-window.gif)
+![Camp in its own small window, ready and then fighting](../media/camp-own-window.gif)
 
 ## What happens at camp
 

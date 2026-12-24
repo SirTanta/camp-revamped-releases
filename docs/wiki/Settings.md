@@ -1,12 +1,12 @@
 # Settings
 
-[Home](Home.md) | [Install](Install.md) | [Using it](Using-it.md) | Settings | [With Gambits](With-Gambits.md) | [Troubleshooting](Troubleshooting.md) | [Changes](Changes.md)
+[Home](Home) | [Install](Install) | [Using it](Using-it) | Settings | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
 Press the three dots on the **Camp** tab. The page is called **Camp settings**. **Back** returns to the camp. The icon beside it (**Refresh**) sends your settings to the server again.
 
 Settings are saved for each character and apply to the camp you have and to later ones.
 
-![The Camp settings page from top to bottom](../media/settings.gif)
+![The Camp settings page from top to bottom](../media/camp-settings.gif)
 
 ## The next pull waits for
 
@@ -33,7 +33,7 @@ Settings are saved for each character and apply to the camp you have and to late
 
 With **Priority** on and fewer than two monsters picked, the page says: "Pick two or more monsters under What to pull to give them an order."
 
-The pull levels do not apply to monsters you picked. See [Using it](Using-it.md#what-to-pull).
+The pull levels do not apply to monsters you picked. See [Using it](Using-it#what-to-pull).
 
 ### Opener
 

@@ -1,29 +1,67 @@
-# Camp Revamped 0.1.3 (alpha), draft
+# Camp Revamped 0.1.3 (alpha)
 
-For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. **Not released.** TO CONFIRM: date, file name and SHA-256.
+Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand, and your squad mates hold that spot: they fight what comes to it, rest between fights, and one of them can go out and pull the next monster. You decide who pulls, what they pull and who takes part. Your own character is never moved.
+
+For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name and SHA-256.
 
 > **This is an alpha.** I have used an earlier version (0.1.0) in my own game. This version, 0.1.3, was tested outside the game only.
 
-![The drop-down What to pull with two monsters ticked](docs/media/what-to-pull.gif)
+![The drop-down What to pull: two monsters are ticked, then Anything clears them](docs/media/camp-what-to-pull.gif)
+
+*A drawing with made-up mates and monsters, not a picture from the game.*
 
 ## What is new
 
 - **Pull more than one kind of monster.** What to pull is a drop-down with a tick for each monster. It stays open while you tick, and the puller goes for any of them. "Anything" clears your choice.
 - **Your mates as portraits.** Who holds the camp shows the job picture, the name, the jobs and what each mate does. A gold frame means the mate holds the camp. Click a portrait to switch.
-- **Places from your gambits.** With Gambits, a gambit that is ON can place a mate in a camp fight, for example behind the monster. Camp keeps the mate inside the camp. I have not seen this one in the game yet.
+- **Places from your gambits.** With Gambits, a gambit that is ON can place a mate in a camp fight, for example behind the monster. Camp keeps the mate inside the camp. I have not seen this in the game yet.
 
 ## Known limits
 
-- Only New mates can hold a camp.
+- Only **New** mates can hold a camp. A Classic mate keeps XI Forever's own play, and the tab says so.
 - With Camp alone your healers cure in a fight only. Between fights they rest.
 - Do not use the game's own `!squad camp` at the same time.
-- Your ticks belong to the camp. Camp off, or changing area, clears them.
+- Your ticks under What to pull belong to the camp. **Camp off**, or changing area, clears them.
+- A press right after a login can come too late. Press it again.
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
 - A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.
 - It needs the TantaSuite it is delivered with.
 
-## The way back
+## How this release was checked
 
-Type `/suite safe` in the game, or use **Rollback** or **Back to how it was before TantaSuite** in the setup. Keep the unpacked folder.
+1. Offline tests.
+2. Planted faults that the tests must catch.
+3. Install, update and rollback rehearsals.
+4. A full server test on a test world.
+5. Side-by-side tests with all add-ons together.
+6. An independent review.
+7. Then play testing in the game.
 
-The camp is the work of the XI Forever team, and I thank them for it. They did not make this add-on and do not support it. GPL-3.0.
+What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki (not public yet). Not every step is done for it yet.
+
+## Install and the way back
+
+1. Close the game. Press **STOP** in the launcher and close the launcher.
+2. Unpack the whole ZIP. Inside your XI Forever Offline folder is easiest, any other place works too.
+3. Start **TantaSuite Setup.bat**. Switch **CampRevamped** to **ON** and press **Install selected**.
+4. In the launcher open **OPTIONS**, **Addons** and check that **TantaSuite_Core** and **TantaSuite_CampRevamped** are ticked. Press **Refresh** if the launcher was open.
+5. Start the game. Press the small **TantaSuite** button, or type `/suite`.
+
+Keep the unpacked folder: the way back is in its setup.
+
+- **In the game:** type `/suite safe`. Every add-on is unloaded and your mates go back to XI Forever.
+- **The last change:** start the setup again, open **More actions** and choose **Rollback**.
+- **Everything:** press **Back to how it was before TantaSuite** in the setup. It takes back all changes at once, after one yes.
+
+## Part of TantaSuite
+
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
+- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet)
+
+## Credit and licence
+
+I am SirTanta. It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
+
+The camp itself is the work of the XI Forever team, lifted from the Squads of XI Forever Offline v0.5.0. Thank you to them, and to Phoenix and LandSandBoat, on which their server stands.
+
+Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.

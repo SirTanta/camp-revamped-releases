@@ -1,6 +1,6 @@
 # Changes
 
-[Home](Home.md) | [Install](Install.md) | [Using it](Using-it.md) | [Settings](Settings.md) | [With Gambits](With-Gambits.md) | [Troubleshooting](Troubleshooting.md) | Changes
+[Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | Changes
 
 ## 0.1.3 for XI Forever v0.5.0
 
@@ -8,7 +8,7 @@ Not released yet. I tested it outside the game only.
 
 - What to pull is a drop-down with a tick for each monster. Tick as many as you like, it stays open; the puller goes for any of them. "Anything" clears your choice. Closed, it says what you chose.
 - Who holds the camp shows your mates as portraits, as in Gambits: the job picture, the name, main and support job, and what each one does. A gold frame means that mate holds the camp. Click a portrait to switch.
-- With Gambits, a gambit that is ON can place a mate in a camp fight. Camp keeps the mate inside the camp and has the mate back when the monster is down. See [With Gambits](With-Gambits.md). Without such a gambit nothing changes.
+- With Gambits, a gambit that is ON can place a mate in a camp fight. Camp keeps the mate inside the camp and has the mate back when the monster is down. See [With Gambits](With-Gambits). Without such a gambit nothing changes.
 
 ## 0.1.0 for XI Forever v0.5.0
 

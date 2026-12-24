@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[Home](Home.md) | [Install](Install.md) | [Using it](Using-it.md) | [Settings](Settings.md) | [With Gambits](With-Gambits.md) | Troubleshooting | [Changes](Changes.md)
+[Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With Gambits](With-Gambits) | Troubleshooting | [Changes](Changes)
 
 If something is wrong, press **Camp off**, or type `/suite safe`. Both are built to give your mates back to XI Forever.
 
@@ -116,4 +116,4 @@ The puller also reports in your chat, with its name in front: "pulling Mandragor
 - **The setup says "Close the game first" or "Close the game server first".** Close what it names. Nothing was changed.
 - **The setup says this XI Forever is another version.** Camp is made for v0.5.0.
 
-See also [Using it](Using-it.md) and [Settings](Settings.md).
+See also [Using it](Using-it) and [Settings](Settings).

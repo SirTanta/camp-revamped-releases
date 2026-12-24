@@ -1,6 +1,6 @@
 # Install
 
-[Home](Home.md) | Install | [Using it](Using-it.md) | [Settings](Settings.md) | [With Gambits](With-Gambits.md) | [Troubleshooting](Troubleshooting.md) | [Changes](Changes.md)
+[Home](Home) | Install | [Using it](Using-it) | [Settings](Settings) | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
 **The download is not public yet.** These steps are for the setup of TantaSuite 0.1.7 (alpha).
 
@@ -32,7 +32,7 @@ Close the game and the launcher. Start the setup of the newer package, leave **C
 
 - **In the game, right now:** press **Camp off**. Or type `/suite safe`: every add-on is unloaded and your mates go back to XI Forever.
 - **Only Camp:** switch **CampRevamped** to **OFF** in the setup and press **Install selected**.
-- **The last change:** open **More actions** in the setup and choose **Rollback**.
+- **The last change:** open **More actions** in the setup and choose **Rollback**. It puts everything back as it was before the last change of the setup.
 - **Everything:** press **Back to how it was before TantaSuite** in the setup.
 
 Your saved settings are in `Ashita\config\addons\TantaSuite`.

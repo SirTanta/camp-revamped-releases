@@ -4,34 +4,67 @@
 
 > **This is an alpha.** I have used an earlier version (0.1.0) in my own game. This version, 0.1.3, was tested outside the game only.
 
-![The Camp tab through an evening: Start, a pull, the fight, waiting for a mate who is low on MP, the next pull, Pause](../media/an-evening-at-camp.gif)
+![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](../media/camp-evening.gif)
 
-I took the camp of XI Forever's Squads and gave it a tab of its own in TantaSuite. You set a camp where you stand and choose who pulls and what. Your squad fights at camp, rests between fights, and waits when the healer runs dry. Your own character is never moved.
+*A drawing with made-up mates and monsters, not a picture from the game.*
 
-The moving pictures are drawings by the add-on's own code, made outside the game. Names and monsters in them are made up.
+## What it is
 
-## Pages
+Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand, and your squad mates hold that spot: they fight what comes to it, rest between fights, and one of them can go out and pull the next monster. You decide who pulls, what they pull and who takes part. Your own character is never moved.
+
+## Why
+
+I play XI Forever Offline myself and just wanted to do my own thing and have the freedom and flexibility to do it: pick a spot, choose who pulls and what, and let the squad do the rest.
+
+## Start here
 
 | Page | What is in it |
 |---|---|
-| [Install](Install.md) | What you need, how to install, update and remove |
-| [Using it](Using-it.md) | Every button, list and word of the Camp tab, step by step |
-| [Settings](Settings.md) | Every setting, its choices and its default |
-| [With Gambits](With-Gambits.md) | What changes when Gambits plays your mates at camp |
-| [Troubleshooting](Troubleshooting.md) | The messages you can see and what to do |
-| [Changes](Changes.md) | What is new in each version |
+| [Install](Install) | What you need, how to install, update and remove |
+| [Using it](Using-it) | Every button, list and word of the Camp tab, step by step |
+| [Settings](Settings) | Every setting, its choices and its default |
+| [With Gambits](With-Gambits) | What changes when Gambits plays your mates at camp |
+| [Troubleshooting](Troubleshooting) | The messages you can see and what to do |
+| [Changes](Changes) | What is new in each version |
 
 ## Good to know
 
 - Only **New** mates can hold a camp. A Classic mate keeps XI Forever's own play, and the tab says so.
-- With Camp alone, healers cure in a fight only, as XI Forever's own rules do. Between fights they rest.
+- With Camp alone your healers cure in a fight only. Between fights they rest.
 - Do not use the game's own `!squad camp` at the same time.
-- Not there yet: the Valor page bonus, a chosen opener spell, a tank in the middle of the camp, and Utsusemi before a pull.
-- A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.
+- Your ticks under What to pull belong to the camp. **Camp off**, or changing area, clears them.
 - A press right after a login can come too late. Press it again.
+- Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
+- A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.
+- It needs the TantaSuite it is delivered with.
 
-## Thanks
+## How each release is checked
 
-Thank you to the XI Forever team. The camp is their own work, lifted from the Squads of XI Forever Offline v0.5.0 with its words and defaults. Their server stands on Phoenix and LandSandBoat. The `NOTICE` file says which code comes from where.
+1. Offline tests.
+2. Planted faults that the tests must catch.
+3. Install, update and rollback rehearsals.
+4. A full server test on a test world.
+5. Side-by-side tests with all add-ons together.
+6. An independent review.
+7. Then play testing in the game.
 
-I made this add-on, not the XI Forever team. Please do not send problems with it to them. GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.
+What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki (not public yet). Not every step is done for it yet.
+
+## Part of TantaSuite
+
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
+- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet)
+
+## One person
+
+My goal is fewer, more careful updates that don't break your game, so you rarely need Rollback. It's there if you do.
+
+TantaSuite is a one-person project. That's why updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
+
+## Credit and licence
+
+I am SirTanta. It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
+
+The camp itself is the work of the XI Forever team, lifted from the Squads of XI Forever Offline v0.5.0. Thank you to them, and to Phoenix and LandSandBoat, on which their server stands.
+
+Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.

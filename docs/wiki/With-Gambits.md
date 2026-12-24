@@ -1,8 +1,8 @@
 # With Gambits
 
-[Home](Home.md) | [Install](Install.md) | [Using it](Using-it.md) | [Settings](Settings.md) | With Gambits | [Troubleshooting](Troubleshooting.md) | [Changes](Changes.md)
+[Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | With Gambits | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
-Camp and [Gambits Revamped](https://github.com/SirTanta/gambits-revamped-releases) are two tabs of TantaSuite. Camp works without Gambits. With both, each does its own part.
+Camp and Gambits Revamped are two tabs of TantaSuite. Camp works without Gambits. With both, each does its own part.
 
 | | Camp | Gambits |
 |---|---|---|

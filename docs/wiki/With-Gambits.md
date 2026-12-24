@@ -1,0 +1,36 @@
+# With Gambits
+
+[Home](Home.md) | [Install](Install.md) | [Using it](Using-it.md) | [Settings](Settings.md) | With Gambits | [Troubleshooting](Troubleshooting.md) | [Changes](Changes.md)
+
+Camp and [Gambits Revamped](https://github.com/SirTanta/gambits-revamped-releases) are two tabs of TantaSuite. Camp works without Gambits. With both, each does its own part.
+
+| | Camp | Gambits |
+|---|---|---|
+| Where the squad stays | yes | |
+| Who pulls, what, and when | yes | |
+| Sitting down between fights | yes | |
+| Spells, songs, abilities and weapon skills | | yes, for a mate you activated |
+| The place of a mate in a fight | when no gambit asks for one | when a gambit that is ON asks for one |
+
+## Places in a fight
+
+New in 0.1.3. A gambit can say where a mate stands in a fight: behind the monster, or at the back.
+
+1. Your mate fights the camp's monster.
+2. A gambit that is **ON** wants the mate somewhere else. Camp lets Gambits walk the mate there.
+3. Camp leaves the mate on that spot while the monster stays near.
+4. When the monster is down, Camp has the mate again. It also takes the mate back for the next pull.
+
+Camp keeps everybody at the camp. A mate who gets more than 5 yalms outside the **Fight radius**, or outside the monster's own distance if that is farther, is fetched back. Gambits cannot move that mate again for the same monster.
+
+With no such gambit switched on, nothing changes.
+
+> I tested this outside the game only, together with Gambits 0.2.10. I have not seen it in the game yet.
+
+## Healing at camp
+
+With Camp alone, healers cure in a fight only. A mate whom Gambits plays can cure at any time. A mate who rests gets up to cast.
+
+## The puller
+
+While a mate is out on a pull, Camp also has the mate's actions, so that no song or spell stops the way home. After the pull Gambits has them again.

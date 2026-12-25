@@ -2,9 +2,9 @@
 
 **Pick a spot. Your mates hold it, pull, fight and rest.**
 
-A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.1.4, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.1.6, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.4, was tested outside the game only.
+> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.6, was tested outside the game only, in part on a test server.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](docs/media/camp-evening.gif)
 
@@ -26,7 +26,7 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 - **What to pull:** tick the monsters, as many as you like, or take anything of a good level.
 - **Who holds the camp:** your mates as portraits, with what each one does. Click one to leave a mate out.
 - The next pull waits until everybody has enough HP and MP, and the tab says what it waits for.
-- With Gambits, a gambit that is ON can place a mate in a camp fight, and Camp keeps the mate inside the camp. I have not seen this in the game yet.
+- With Gambits, a gambit that is ON can place a mate in a camp fight, and Camp keeps the mate inside the camp. It worked on a test server. I have not seen it in the game yet.
 
 Every button and window, each with a moving picture: [the wiki](https://github.com/SirTanta/camp-revamped-releases/wiki).
 
@@ -64,6 +64,7 @@ More: [Install](https://github.com/SirTanta/camp-revamped-releases/wiki/Install)
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
 - A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.
 - It needs the TantaSuite it is delivered with.
+- After **Camp off** a mate who stands where nobody can walk down, such as a hill, can stay behind. Walk closer, change area, or send the mate home and call again.
 
 ## How each release is checked
 

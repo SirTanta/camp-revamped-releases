@@ -14,7 +14,7 @@ Camp and Gambits Revamped are two tabs of TantaSuite. Camp works without Gambits
 
 ## Places in a fight
 
-New in 0.1.3. A gambit can say where a mate stands in a fight: behind the monster, or at the back.
+A gambit can say where a mate stands in a fight: behind the monster, or at the back.
 
 1. Your mate fights the camp's monster.
 2. A gambit that is **ON** wants the mate somewhere else. Camp lets Gambits walk the mate there.
@@ -25,7 +25,7 @@ Camp keeps everybody at the camp. A mate who gets more than 5 yalms outside the 
 
 With no such gambit switched on, nothing changes.
 
-> I have not seen this in the game yet. On a test server without a game window, with version 0.1.3, two mates walked to the places of their gambits and were with Camp again after the fight.
+> I have not seen this in the game yet. On a test server without a game window, with version 0.1.6, the mates walked to the places of their gambits, stayed there without stepping to and fro, and were with Camp again after the fight.
 
 ## Healing at camp
 

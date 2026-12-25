@@ -1,6 +1,6 @@
 # Camp Revamped: licence and credits
 
-Camp Revamped 0.1.4, TantaSuite edition. Author: SirTanta.
+Camp Revamped 0.1.6, TantaSuite edition. Author: SirTanta.
 
 ## Licence
 

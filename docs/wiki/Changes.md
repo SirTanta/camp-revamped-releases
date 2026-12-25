@@ -4,7 +4,7 @@
 
 ## 0.1.8 for XI Forever v0.5.0
 
-Not released yet. I tested it outside the game only. The version before it, 0.1.7, was also tried on a test server.
+Not released yet. I tested it outside the game only, in part on a test server.
 
 ### New and changed since 0.1.0, my last test build
 
@@ -20,7 +20,7 @@ Not released yet. I tested it outside the game only. The version before it, 0.1.
 - A mate put the weapon away each time the game refused a walk that a gambit asked for. *Tried on a test server.*
 - After such a refused walk a mage could stay beside the monster until it fell. Camp walks the mage out now. *Tested offline only.*
 - The wait after refused walks went over to the next monster, so a mate reached the place of a gambit there up to 15 seconds late. *Tested offline only.*
-- A mate whom a gambit had placed far from the monster, such as a Red Mage at the back, was called away after 20 seconds, walked to and fro and drew the weapon again and again. The mate is left on that spot now. *The fault was seen on a test server, the fix is tested offline only.*
+- A mate whom a gambit had placed far from the monster, such as a Red Mage at the back, was called away after 20 seconds, walked to and fro and drew the weapon again and again. The mate is left on that spot now. *The fault and the fix were seen on a test server.*
 
 ### Removed since 0.1.0
 

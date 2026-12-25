@@ -4,7 +4,7 @@
 
 A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.1.8, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.8, was tested outside the game only. The version before it, 0.1.7, was also tried on a test server.
+> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.8, was tested outside the game only, in part on a test server.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](docs/media/camp-evening.gif)
 

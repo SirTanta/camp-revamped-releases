@@ -27,7 +27,7 @@ A Bard stays where the song lines put the Bard, also inside a camp. I have not s
 
 With no such gambit switched on, nothing changes.
 
-> I have not seen this in the game yet. On a test server without a game window, with version 0.1.7, the mates walked to the places of their gambits, and were with Camp again after the fight. One of them, at a far spot, stepped to and fro after 20 seconds. That is fixed in 0.1.8, and the fix is tested offline only.
+> I have not seen this in the game yet. On a test server without a game window, with version 0.1.8, the mates walked to the places of their gambits, and were with Camp again after the fight. A Red Mage stayed on a far spot for 50 seconds of a fight and went on casting.
 
 ## Healing at camp
 

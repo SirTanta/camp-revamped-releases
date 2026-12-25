@@ -2,9 +2,17 @@
 
 **Pick a spot. Your mates hold it, pull, fight and rest.**
 
-A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server). **On v0.5.7, do not update past it yet:** this alpha does not install on v0.5.8. Version 0.1.9, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite. Version 0.1.9, an alpha, in TantaSuite 0.1.8.
 
-> **This is an alpha.** I have used an earlier test build in my own game. Version 0.1.8 was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run. This version, 0.1.9, does the same: only words inside its files are others.
+For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there).
+
+**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
+
+**Download:** it comes in TantaSuite, all in one, on its [Releases page](https://github.com/SirTanta/tantasuite-releases/releases). There is no separate file here.
+
+> **This is an alpha.** I have used an earlier test build (0.1.0) in my own game. This version, 0.1.9, was tested outside the game only. On the test server with v0.5.0 it passed all 31 checks of a camp with five mates and all 25 checks of a camp together with GambitsRevamped. One more test, a mate on a spot far from the monster, ran with 0.1.8 and passed all 18 checks. The code of the two is the same, only words inside the files are others.
+
+**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. Nothing was played there. Nobody has played this version in the game yet.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](docs/media/camp-evening.gif)
 
@@ -14,7 +22,7 @@ A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **
 
 Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand, and your squad mates hold that spot: they fight what comes to it, rest between fights, and one of them can go out and pull the next monster. You decide who pulls, what they pull and who takes part. Your own character is never moved.
 
-It is one of the add-ons of [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet).
+It is one of the add-ons of [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases).
 
 ## Where it comes from
 
@@ -40,8 +48,8 @@ Every button and window, each with a moving picture: [the wiki](https://github.c
 
 ## What you need
 
-- XI Forever Offline v0.5.0 or v0.5.7 (not yet tried on a v0.5.7 server), the game and the server in the same version, on Windows. The setup does not install on another version.
-- TantaSuite (version TO CONFIRM). This add-on is a tab in its window and does not run without it.
+- XI Forever Offline v0.5.0 or v0.5.7 (starts on a v0.5.7 server, not yet played there), the game and the server in the same version, on Windows. The setup does not install on another version.
+- [TantaSuite 0.1.8](https://github.com/SirTanta/tantasuite-releases/releases). This add-on is a tab in its window and does not run without it.
 - New squad mates. On v0.5.7 every mate is a New one.
 
 ## Install
@@ -58,13 +66,15 @@ More: [Install](https://github.com/SirTanta/camp-revamped-releases/wiki/Install)
 
 New to it? [One fight at a camp](https://github.com/SirTanta/camp-revamped-releases/wiki/Using-it), in five steps.
 
-If you move from v0.5.0 to v0.5.7, back up the database of your game first: my Rollback takes back only what TantaSuite changed, not the update of XI Forever. How to do it, step by step, is on the page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of the TantaSuite wiki (not public yet).
+**Stay on the version of XI Forever you have.** On v0.5.0 stay there, on v0.5.7 stay there: the Update button of the launcher gives v0.5.8, and this alpha does not install on it. More: [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) in the TantaSuite wiki.
 
 ## Take it back
 
 - **In the game:** type `/suite safe`. Every add-on is unloaded and your mates go back to XI Forever.
 - **The last change:** start the setup again, open **More actions** and choose **Rollback**.
 - **Everything:** press **Back to how it was before TantaSuite** in the setup. It takes back all changes at once, after one yes.
+
+The setup can refuse a way back after an update of XI Forever or when a saved copy is damaged. **Remove everything** takes TantaSuite out then. More: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
 
 ## Known limits
 
@@ -88,18 +98,18 @@ If you move from v0.5.0 to v0.5.7, back up the database of your game first: my R
 6. An independent review.
 7. Then play testing in the game.
 
-What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki (not public yet). Not every step is done for it yet.
+What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki. Not every step is done for it yet.
 
 ## Report a problem
 
-Found a problem? [Open an issue](https://github.com/SirTanta/camp-revamped-releases/issues) (not public yet). Say which version you have, what you did and what happened.
+Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases/issues). Say which version you have, what you did and what happened.
 
 If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
 ## Part of TantaSuite
 
-- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
-- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki) (not public yet)
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
+- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
 
 ## One person
 
@@ -113,6 +123,6 @@ I am SirTanta. It is not made or supported by the XI Forever team or by Square E
 
 Whose work the camp is stands at the top, under **Where it comes from**.
 
-**The source code** of this release is in the source ZIP (file name TO CONFIRM), beside the download, in the [release of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
+**The source code** of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download, in the [release of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
 
 Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project. The full text is in [LICENSE](LICENSE), the credits are in [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md).

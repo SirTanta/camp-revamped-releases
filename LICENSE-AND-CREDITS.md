@@ -6,7 +6,7 @@ Camp Revamped 0.1.4, TantaSuite edition. Author: SirTanta.
 
 Camp Revamped is free software under the **GNU General Public License, version 3 (GPL-3.0)**. It comes without any warranty. The full text is in `LICENSE` in the package and at [gnu.org](https://www.gnu.org/licenses/gpl-3.0.html).
 
-**The source code.** Camp Revamped is written in Lua, and Lua runs from its source. The files of the add-on in the package are its source code: nothing is compiled, packed or left out. You may read, change and share them under the GPL-3.0.
+**The source code** of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download, in the [release of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
 
 ## Where it comes from
 

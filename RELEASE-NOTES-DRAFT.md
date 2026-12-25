@@ -4,7 +4,7 @@ Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand,
 
 For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name and SHA-256.
 
-> **This is an alpha.** I have used an earlier version (0.1.0) in my own game. This version, 0.1.4, was tested outside the game only.
+> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.4, was tested outside the game only.
 
 ![The drop-down What to pull: two monsters are ticked, then Anything clears them](docs/media/camp-what-to-pull.gif)
 
@@ -54,6 +54,12 @@ Keep the unpacked folder: the way back is in its setup.
 - **The last change:** start the setup again, open **More actions** and choose **Rollback**.
 - **Everything:** press **Back to how it was before TantaSuite** in the setup. It takes back all changes at once, after one yes.
 
+## Report a problem
+
+Found a problem? [Open an issue](https://github.com/SirTanta/camp-revamped-releases/issues) (not public yet). Say which version you have, what you did and what happened.
+
+If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+
 ## Part of TantaSuite
 
 - [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet)
@@ -64,5 +70,7 @@ Keep the unpacked folder: the way back is in its setup.
 I am SirTanta. It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
 
 The camp itself is the work of the XI Forever team, lifted from the Squads of XI Forever Offline v0.5.0. Thank you to them, and to Phoenix and LandSandBoat, on which their server stands.
+
+**The source code** of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download, in the [release of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
 
 Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project.

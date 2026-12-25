@@ -116,4 +116,10 @@ The puller also reports in your chat, with its name in front: "pulling Mandragor
 - **The setup says "Close the game first" or "Close the game server first".** Close what it names. Nothing was changed.
 - **The setup says this XI Forever is another version.** Camp is made for v0.5.0.
 
+## Report a problem
+
+Found a problem? [Open an issue](https://github.com/SirTanta/camp-revamped-releases/issues) (not public yet). Say which version you have, what you did and what happened.
+
+If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
+
 See also [Using it](Using-it) and [Settings](Settings).

@@ -64,7 +64,6 @@ More: [Install](https://github.com/SirTanta/camp-revamped-releases/wiki/Install)
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
 - A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.
 - It needs the TantaSuite it is delivered with.
-- After **Camp off** a mate who stands where nobody can walk down, such as a hill, can stay behind. Walk closer, change area, or send the mate home and call again.
 
 ## How each release is checked
 

@@ -73,7 +73,6 @@ The camp itself was tried on a test server with five mates, in earlier versions.
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
 - A Thief whose own XI Forever rules use Sneak Attack or Trick Attack may not use them while holding a camp.
 - It needs the TantaSuite it is delivered with.
-- After **Camp off** a mate who stands where nobody can walk down, such as a hill, can stay behind. Walk closer, change area, or send the mate home and call again.
 
 ## How this release was checked
 

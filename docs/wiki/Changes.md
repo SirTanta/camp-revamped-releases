@@ -59,9 +59,7 @@ The camp itself was tried on a test server with five mates, in earlier versions.
 
 ### Known limits
 
-Those of 0.1.0 below still count, and:
-
-- After **Camp off** a mate who stands where nobody can walk down, such as a hill, can stay behind. Walk closer, change area, or send the mate home and call again.
+Those of 0.1.0 below still count.
 
 ## 0.1.0 for XI Forever v0.5.0
 

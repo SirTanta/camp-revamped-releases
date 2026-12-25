@@ -25,7 +25,7 @@ Camp keeps everybody at the camp. A mate who gets more than 5 yalms outside the 
 
 With no such gambit switched on, nothing changes.
 
-> I have not seen this in the game yet. On a test server without a game window, with version 0.1.6, the mates walked to the places of their gambits, stayed there without stepping to and fro, and were with Camp again after the fight.
+> I have not seen this in the game yet. On a test server without a game window, with version 0.1.7, the mates walked to the places of their gambits, and were with Camp again after the fight. One of them, at a far spot, stepped to and fro after 20 seconds. That is fixed in 0.1.8, and the fix is tested offline only.
 
 ## Healing at camp
 

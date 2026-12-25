@@ -2,7 +2,9 @@
 
 [Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | Changes
 
-## 0.1.8 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
+## 0.1.9 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
+
+It does what 0.1.8 does. Only words inside the files are others.
 
 Not released yet. I tested it outside the game only, in part on a test server, both on v0.5.0. With the files of v0.5.7 only offline tests were run.
 

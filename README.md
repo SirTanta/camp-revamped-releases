@@ -2,9 +2,9 @@
 
 **Pick a spot. Your mates hold it, pull, fight and rest.**
 
-A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. Version 0.1.8, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. Version 0.1.9, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.8, was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run.
+> **This is an alpha.** I have used an earlier test build in my own game. Version 0.1.8 was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run. This version, 0.1.9, does the same: only words inside its files are others.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](docs/media/camp-evening.gif)
 
@@ -13,6 +13,14 @@ A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **
 ## What it is
 
 Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand, and your squad mates hold that spot: they fight what comes to it, rest between fights, and one of them can go out and pull the next monster. You decide who pulls, what they pull and who takes part. Your own character is never moved.
+
+It is one of the add-ons of [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases) (not public yet).
+
+## Where it comes from
+
+The camp is **XI Forever Offline's**. Holding a spot, pulling, fighting and resting there is the work of the XI Forever Offline team. The rules of my camp are code taken from their server and changed by me, and most words, choices and defaults in the window are theirs too. In their files, the space between mates is credited to a squad update that was merged into XI Forever, and the order in which monsters are pulled to a wish of Takabe. Their server stands on **[Phoenix](https://github.com/phoenixffxi/Phoenix)**, and Phoenix on **[LandSandBoat](https://github.com/LandSandBoat/server)**. **Ashita**, by atom0s and the Ashita team, runs the add-on.
+
+My part is the page in the window, more ways out when a mate gets stuck, and making the camp play together with GambitsRevamped. Thank you to all of them. The XI Forever team did not make this add-on and does not support it: please bring problems with it to me, not to them.
 
 ## Why
 
@@ -103,7 +111,7 @@ TantaSuite is a one-person project. That's why updates come only on the 1st and 
 
 I am SirTanta. It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
 
-The camp itself is the work of the XI Forever team, lifted from the Squads of XI Forever Offline v0.5.0. Thank you to them, and to Phoenix and LandSandBoat, on which their server stands.
+Whose work the camp is stands at the top, under **Where it comes from**.
 
 **The source code** of this release is in the source ZIP (file name TO CONFIRM), beside the download, in the [release of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
 

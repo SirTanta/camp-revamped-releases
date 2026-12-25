@@ -1,6 +1,6 @@
 # Camp Revamped
 
-**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.9, for XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**.
+**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.9, for XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server).
 
 > **This is an alpha.** I have used an earlier test build in my own game. Version 0.1.8 was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run. This version, 0.1.9, does the same: only words inside its files are others.
 

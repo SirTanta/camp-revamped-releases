@@ -115,7 +115,7 @@ The puller also reports in your chat, with its name in front: "pulling Mandragor
 - **The puller runs to a monster high up and comes back without it.** Nobody can climb there. Choose other monsters under **What to pull**, or move the camp.
 - **Mates act strangely with a camp.** Do not use the game's own `!squad camp` at the same time.
 - **The setup says "Close the game first" or "Close the game server first".** Close what it names. Nothing was changed.
-- **The setup says this XI Forever is another version.** This Camp is for v0.5.0 and v0.5.7 (TO CONFIRM).
+- **The setup says this XI Forever is another version.** This Camp is for v0.5.0 and v0.5.7 (not yet tried on a v0.5.7 server).
 
 ## Report a problem
 

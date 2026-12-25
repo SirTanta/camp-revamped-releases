@@ -2,7 +2,7 @@
 
 [Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | Changes
 
-## 0.1.9 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
+## 0.1.9 for XI Forever v0.5.0 and v0.5.7 (not yet tried on a v0.5.7 server)
 
 It does what 0.1.8 does. Only words inside the files are others.
 

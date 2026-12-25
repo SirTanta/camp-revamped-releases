@@ -4,13 +4,13 @@
 
 A free, unofficial add-on of TantaSuite. Version 0.1.9, an alpha, in TantaSuite 0.1.8.
 
-For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly).
+For XI Forever Offline **v0.5.0** and **v0.5.7**.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
 **Download:** it comes in TantaSuite, all in one, on its [Releases page](https://github.com/SirTanta/tantasuite-releases/releases). There is no separate file here.
 
-> **This is an alpha.** I have used an earlier test build (0.1.0) in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. On the test server with v0.5.0 it passed all 31 checks of a camp with five mates and all 25 checks of a camp together with GambitsRevamped. One more test, a mate on a spot far from the monster, ran with 0.1.8 and passed all 18 checks. The code of the two is the same, only words inside the files are others.
+> **This is an alpha.** I have used an earlier test build (0.1.0) in my own game. On the test server with v0.5.0 it passed all 31 checks of a camp with five mates and all 25 checks of a camp together with GambitsRevamped. One more test, a mate on a spot far from the monster, ran with 0.1.8 and passed all 18 checks. The code of the two is the same, only words inside the files are others.
 
 **What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 
@@ -21,8 +21,6 @@ For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried the
 ## What it is
 
 Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand, and your squad mates hold that spot: they fight what comes to it, rest between fights, and one of them can go out and pull the next monster. You decide who pulls, what they pull and who takes part. Your own character is never moved.
-
-It is one of the add-ons of [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases).
 
 ## TantaSuite, all in one, and every add-on
 
@@ -61,7 +59,7 @@ Every button and window, each with a moving picture: [the wiki](https://github.c
 
 ## What you need
 
-- XI Forever Offline v0.5.0 or v0.5.7 (TantaSuite 0.1.8 was tried there in the game only briefly), the game and the server in the same version, on Windows. The setup does not install on another version.
+- XI Forever Offline v0.5.0 or v0.5.7, the game and the server in the same version, on Windows. The setup does not install on another version.
 - [TantaSuite 0.1.8](https://github.com/SirTanta/tantasuite-releases/releases). This add-on is a tab in its window and does not run without it.
 - New squad mates. On v0.5.7 every mate is a New one.
 
@@ -120,11 +118,6 @@ What this version has really passed is on the page [Verification](https://github
 Found a problem? [Open an issue](https://github.com/SirTanta/tantasuite-releases/issues). Say which version you have, what you did and what happened.
 
 If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
-
-## Part of TantaSuite
-
-- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
-- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
 
 ## One person
 

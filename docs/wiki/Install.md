@@ -1,6 +1,6 @@
 # Install
 
-[Home](Home) | Install | [Using it](Using-it) | [Settings](Settings) | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
+[Home](Home) | Install | [Using it](Using-it) | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
 **The download is not public yet.** These steps are for the setup of TantaSuite 0.1.7 (alpha).
 

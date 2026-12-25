@@ -26,7 +26,7 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 - **What to pull:** tick the monsters, as many as you like, or take anything of a good level.
 - **Who holds the camp:** your mates as portraits, with what each one does. Click one to leave a mate out.
 - The next pull waits until everybody has enough HP and MP, and the tab says what it waits for.
-- With Gambits, a gambit that is ON can place a mate in a camp fight, and Camp keeps the mate inside the camp. It worked on a test server. I have not seen it in the game yet.
+- With GambitsRevamped, a gambit that is ON can place a mate in a camp fight, and Camp keeps the mate inside the camp. It worked on a test server. I have not seen it in the game yet.
 
 Every button and window, each with a moving picture: [the wiki](https://github.com/SirTanta/camp-revamped-releases/wiki).
 

@@ -1,6 +1,6 @@
 # Changes
 
-[Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | Changes
+[Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | Changes
 
 ## 0.1.8 for XI Forever v0.5.0
 
@@ -10,13 +10,13 @@ Not released yet. I tested it outside the game only. The version before it, 0.1.
 
 - **Pull more than one kind of monster at once.** What to pull is a drop-down with a tick for each monster. It stays open while you tick, and the puller goes for any of them. "Anything" clears your choice. Closed, it names what you chose. *Not tried in the game yet.*
 - **Your mates as portraits.** Who holds the camp shows the job picture, the name, main and support job, and what each mate does. A gold frame means the mate holds the camp. *Not tried in the game yet.*
-- **Places from your gambits.** With Gambits, a gambit that is ON can place a mate in a camp fight: behind the monster, at the back, or at a song's distance. Camp keeps the mate inside the camp, and has the mate back when the monster is down, for the next pull, or when the mate strays too far. Without such a gambit nothing changes. *Tried on a test server, not in the game yet.*
+- **Places from your gambits.** With GambitsRevamped, a gambit that is ON can place a mate in a camp fight: behind the monster, at the back, or at a song's distance. Camp keeps the mate inside the camp, and has the mate back when the monster is down, for the next pull, or when the mate strays too far. Without such a gambit nothing changes. *Tried on a test server, not in the game yet.*
 - **Out of the way sooner.** A mage who ends up beside the monster looks for a way out every second at first, no longer every three. *Not tried in the game yet.*
 
 ### Fixed since 0.1.0
 
 - In a camp fight every walk a gambit asked for was refused. *Tried on a test server.*
-- A mate placed by a gambit stepped to and fro behind the monster and drew the weapon again and again. The mate now comes straight back from Gambits to Camp. *Tried on a test server.*
+- A mate placed by a gambit stepped to and fro behind the monster and drew the weapon again and again. The mate now comes straight back from GambitsRevamped to Camp. *Tried on a test server.*
 - A mate put the weapon away each time the game refused a walk that a gambit asked for. *Tried on a test server.*
 - After such a refused walk a mage could stay beside the monster until it fell. Camp walks the mage out now. *Tested offline only.*
 - The wait after refused walks went over to the next monster, so a mate reached the place of a gambit there up to 15 seconds late. *Tested offline only.*

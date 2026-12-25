@@ -1,6 +1,6 @@
 # Settings
 
-[Home](Home) | [Install](Install) | [Using it](Using-it) | Settings | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
+[Home](Home) | [Install](Install) | [Using it](Using-it) | Settings | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
 Press the three dots on the **Camp** tab. The page is called **Camp settings**. **Back** returns to the camp. The icon beside it (**Refresh**) sends your settings to the server again.
 

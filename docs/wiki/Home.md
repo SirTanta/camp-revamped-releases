@@ -23,7 +23,7 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 | [Install](Install) | What you need, how to install, update and remove |
 | [Using it](Using-it) | Every button, list and word of the Camp tab, step by step |
 | [Settings](Settings) | Every setting, its choices and its default |
-| [With Gambits](With-Gambits) | What changes when Gambits plays your mates at camp |
+| [With GambitsRevamped](With-GambitsRevamped) | What changes when GambitsRevamped plays your mates at camp |
 | [Troubleshooting](Troubleshooting) | The messages you can see and what to do |
 | [Changes](Changes) | What is new in each version |
 

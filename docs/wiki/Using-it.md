@@ -1,6 +1,6 @@
 # Using it
 
-[Home](Home) | [Install](Install) | Using it | [Settings](Settings) | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
+[Home](Home) | [Install](Install) | Using it | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
 The moving pictures are drawings by the add-on's own code, made outside the game. Names and monsters in them are made up.
 

@@ -3,6 +3,6 @@
 - [Install](Install)
 - [Using it](Using-it)
 - [Settings](Settings)
-- [With Gambits](With-Gambits)
+- [With GambitsRevamped](With-GambitsRevamped)
 - [Troubleshooting](Troubleshooting)
 - [Changes](Changes)

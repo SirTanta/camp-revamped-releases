@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With Gambits](With-Gambits) | Troubleshooting | [Changes](Changes)
+[Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | Troubleshooting | [Changes](Changes)
 
 If something is wrong, press **Camp off**, or type `/suite safe`. Both are built to give your mates back to XI Forever.
 

@@ -2,9 +2,9 @@
 
 **Pick a spot. Your mates hold it, pull, fight and rest.**
 
-A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.1.3, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.1.4, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier version (0.1.0) in my own game. This version, 0.1.3, was tested outside the game only.
+> **This is an alpha.** I have used an earlier version (0.1.0) in my own game. This version, 0.1.4, was tested outside the game only.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](docs/media/camp-evening.gif)
 

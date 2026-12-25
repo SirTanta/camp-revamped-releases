@@ -1,10 +1,10 @@
-# Camp Revamped 0.1.3 (alpha)
+# Camp Revamped 0.1.4 (alpha)
 
 Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand, and your squad mates hold that spot: they fight what comes to it, rest between fights, and one of them can go out and pull the next monster. You decide who pulls, what they pull and who takes part. Your own character is never moved.
 
 For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name and SHA-256.
 
-> **This is an alpha.** I have used an earlier version (0.1.0) in my own game. This version, 0.1.3, was tested outside the game only.
+> **This is an alpha.** I have used an earlier version (0.1.0) in my own game. This version, 0.1.4, was tested outside the game only.
 
 ![The drop-down What to pull: two monsters are ticked, then Anything clears them](docs/media/camp-what-to-pull.gif)
 
@@ -15,6 +15,7 @@ For XI Forever Offline v0.5.0, in TantaSuite 0.1.7. TO CONFIRM: date, file name 
 - **Pull more than one kind of monster.** What to pull is a drop-down with a tick for each monster. It stays open while you tick, and the puller goes for any of them. "Anything" clears your choice.
 - **Your mates as portraits.** Who holds the camp shows the job picture, the name, the jobs and what each mate does. A gold frame means the mate holds the camp. Click a portrait to switch.
 - **Places from your gambits.** With Gambits, a gambit that is ON can place a mate in a camp fight, for example behind the monster. Camp keeps the mate inside the camp. I have not seen this in the game yet.
+- **Out of the way sooner.** A mage who ends up beside the monster looks for a way out sooner.
 
 ## Known limits
 

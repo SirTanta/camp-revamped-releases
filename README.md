@@ -2,7 +2,7 @@
 
 **Pick a spot. Your mates hold it, pull, fight and rest.**
 
-A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server). Version 0.1.9, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server). **On v0.5.7, do not update past it yet:** this alpha does not install on v0.5.8. Version 0.1.9, an alpha. The download is not public yet.
 
 > **This is an alpha.** I have used an earlier test build in my own game. Version 0.1.8 was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run. This version, 0.1.9, does the same: only words inside its files are others.
 

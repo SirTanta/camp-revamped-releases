@@ -39,4 +39,4 @@ Your saved settings are in `Ashita\config\addons\TantaSuite`.
 
 ## Before you update XI Forever
 
-Update and Repair in the XI Forever launcher move the game to its newest version. This TantaSuite is for v0.5.0 and v0.5.7 (not yet tried on a v0.5.7 server) only. If you move from v0.5.0 to v0.5.7, back up the database of your game first: my Rollback takes back only what TantaSuite changed, not the update of XI Forever. How to do it, step by step, is on the page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of the TantaSuite wiki (not public yet).
+**If you are on v0.5.7, do not update past it yet.** Update and Repair in the XI Forever launcher move the game to its newest version. That is v0.5.8 now, and this alpha does not install on it. This TantaSuite is for v0.5.0 and v0.5.7 (not yet tried on a v0.5.7 server) only. If you move from v0.5.0 to v0.5.7, back up the database of your game first: my Rollback takes back only what TantaSuite changed, not the update of XI Forever. How to do it, step by step, is on the page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of the TantaSuite wiki (not public yet).

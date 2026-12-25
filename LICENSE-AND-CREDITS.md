@@ -23,7 +23,7 @@ The camp is lifted from XI Forever Offline v0.5.0 by the XI Forever dev team (GP
 
 ## Authors
 
-The `NOTICE` file in the package names whose work each file is, and says what was changed. The author of the Squad Update is named in XI Forever's own files `squad_space.lua` and `squad.lua`.
+The `NOTICE` file in the package names every author as their own files do, keeps their notices as they stand, and says what was changed.
 
 ## Not included
 

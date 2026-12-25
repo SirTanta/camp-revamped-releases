@@ -2,7 +2,7 @@
 
 Camp Revamped is a tab in the TantaSuite window. You set a camp where you stand, and your squad mates hold that spot: they fight what comes to it, rest between fights, and one of them can go out and pull the next monster. You decide who pulls, what they pull and who takes part. Your own character is never moved.
 
-For XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server). TO CONFIRM: the version of TantaSuite, date, file name and SHA-256.
+For XI Forever Offline **v0.5.0** and **v0.5.7** (not yet tried on a v0.5.7 server). **On v0.5.7, do not update past it yet:** this alpha does not install on v0.5.8. TO CONFIRM: the version of TantaSuite, date, file name and SHA-256.
 
 > **This is an alpha.** I have used an earlier test build in my own game. Version 0.1.8 was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run. This version, 0.1.9, does the same: only words inside its files are others.
 

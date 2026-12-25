@@ -2,9 +2,9 @@
 
 [Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With Gambits](With-Gambits) | [Troubleshooting](Troubleshooting) | Changes
 
-## 0.1.6 for XI Forever v0.5.0
+## 0.1.7 for XI Forever v0.5.0
 
-Not released yet. I tested it outside the game only, in part on a test server.
+Not released yet. I tested it outside the game only. The version before it, 0.1.6, was also tried on a test server.
 
 ### New and changed since 0.1.0, my last test build
 
@@ -18,6 +18,8 @@ Not released yet. I tested it outside the game only, in part on a test server.
 - In a camp fight every walk a gambit asked for was refused. *Tried on a test server.*
 - A mate placed by a gambit stepped to and fro behind the monster and drew the weapon again and again. The mate now comes straight back from Gambits to Camp. *Tried on a test server: none of it was left while the monster stood still.*
 - A mate put the weapon away each time the game refused a walk that a gambit asked for. *Tried on a test server.*
+- After such a refused walk a mage could stay beside the monster until it fell. Camp walks the mage out now. *Tested offline only.*
+- The wait after refused walks went over to the next monster, so a mate reached the place of a gambit there up to 15 seconds late. *Tested offline only.*
 
 ### Removed since 0.1.0
 

@@ -1,8 +1,8 @@
 # Camp Revamped
 
-**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.6, for XI Forever Offline v0.5.0.
+**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.7, for XI Forever Offline v0.5.0.
 
-> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.6, was tested outside the game only, in part on a test server.
+> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.7, was tested outside the game only. The version before it, 0.1.6, was also tried on a test server.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](../media/camp-evening.gif)
 

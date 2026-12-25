@@ -4,12 +4,32 @@
 
 The moving pictures are drawings by the add-on's own code, made outside the game. Names and monsters in them are made up.
 
-## A first camp
+## A first camp: one fight
 
-1. Call your mates. Load **CampRevamped** on **+ Add-ons** (see [Install](Install)).
-2. Stand where you want the camp and press **Set camp here**.
-3. Pull monsters yourself, or choose a mate as **Puller** and press **Start**.
-4. When you are done, press **Camp off**.
+You need two or more squad mates beside you. One of them has to be a fighter, such as a Warrior or a Paladin. Stand in a field with easy monsters, a little away from other players.
+
+1. Press the small **TantaSuite** button, or type `/suite`. Choose the tab **Camp**. No such tab? Open **+ Add-ons** and press **Load** beside CampRevamped.
+   *You see your mates as portraits, with **Will hold** under each one.*
+2. Stand where the fight should be and press **Set camp here**.
+   *A line says "Camp set here." Your mates walk to the spot. Under the portraits stands **Walking**, then **Holding**.*
+3. Open **Puller** and choose your fighter.
+   *New buttons appear. The line under them says **Paused**: nothing is pulled yet.*
+4. Press **Start**.
+   *The line says **Pulling**: your fighter goes out and brings a monster. Then it says **Fighting**, and everybody fights at the camp. After the fight the next pull waits until everybody has enough HP and MP.*
+5. Press **Camp off**.
+   *A line says "Camp lifted. Your squad follows you again."*
+
+That was it. You can fight along, or just stand there: Camp never moves your own character.
+
+![A first camp: set it, choose a puller, Start, one fight, Camp off](../media/camp-first-time.gif)
+
+*A drawing with made-up mates, not a picture from the game.*
+
+**Nobody goes out?** The line under the buttons says what the pull waits for. If there is nothing of a good level near you, move on and press **Move camp here**.
+
+**To stop it:** press **Pause** for no more pulls, or **Camp off** to end the camp. In a hurry, type `/suite safe`.
+
+More about this window follows below.
 
 ![Set camp here: the mates walk to the spot and hold it](../media/camp-set.gif)
 

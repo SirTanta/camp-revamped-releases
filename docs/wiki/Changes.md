@@ -2,9 +2,9 @@
 
 [Home](Home) | [Install](Install) | [Using it](Using-it) | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | Changes
 
-## 0.1.8 for XI Forever v0.5.0
+## 0.1.8 for XI Forever v0.5.0 and v0.5.7 (TO CONFIRM)
 
-Not released yet. I tested it outside the game only, in part on a test server.
+Not released yet. I tested it outside the game only, in part on a test server, both on v0.5.0. With the files of v0.5.7 only offline tests were run.
 
 ### New and changed since 0.1.0, my last test build
 
@@ -62,7 +62,8 @@ The camp itself was tried on a test server with five mates, in earlier versions.
 
 ### Known limits
 
-Those of 0.1.0 below still count.
+- A puller can still run to a monster on a ledge that nobody can climb to, and then gives up. XI Forever's own camps skip such a monster on v0.5.7.
+- Those of 0.1.0 below still count.
 
 ## 0.1.0 for XI Forever v0.5.0
 

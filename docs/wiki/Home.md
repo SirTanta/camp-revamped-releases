@@ -1,8 +1,8 @@
 # Camp Revamped
 
-**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.8, for XI Forever Offline v0.5.0.
+**Pick a spot. Your mates hold it, pull, fight and rest.** Version 0.1.8, for XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**.
 
-> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.8, was tested outside the game only, in part on a test server.
+> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.8, was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](../media/camp-evening.gif)
 
@@ -29,9 +29,10 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 
 ## Good to know
 
-- Only **New** mates can hold a camp. A Classic mate keeps XI Forever's own play, and the tab says so.
+- Only **New** mates can hold a camp. On v0.5.0 a Classic mate keeps XI Forever's own play, and the tab says so. On v0.5.7 every mate is a New one.
 - With Camp alone your healers cure in a fight only. Between fights they rest.
 - Do not use the game's own `!squad camp` at the same time.
+- A puller can still run to a monster on a ledge that nobody can climb to, and then gives up. XI Forever's own camps skip such a monster on v0.5.7.
 - Your ticks under What to pull belong to the camp. **Camp off**, or changing area, clears them.
 - A press right after a login can come too late. Press it again.
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.

@@ -2,13 +2,13 @@
 
 [Home](Home) | Install | [Using it](Using-it) | [Settings](Settings) | [With GambitsRevamped](With-GambitsRevamped) | [Troubleshooting](Troubleshooting) | [Changes](Changes)
 
-**The download is not public yet.** These steps are for the setup of TantaSuite 0.1.7 (alpha).
+**The download is not public yet.** These steps are for the setup of the TantaSuite alpha (version TO CONFIRM).
 
 ## What you need
 
-- **XI Forever Offline v0.5.0**, both the game and the server, on Windows. The setup does not install on another version.
+- **XI Forever Offline v0.5.0 or v0.5.7 (TO CONFIRM)**, the game and the server in the same version, on Windows. The setup does not install on another version.
 - **TantaSuite.** Camp is a tab in its window and does not run without it. The setup installs both.
-- At least one **New** mate. Classic mates cannot hold a camp.
+- At least one **New** mate. Classic mates cannot hold a camp. On v0.5.7 every mate is a New one.
 
 ## Install
 
@@ -39,4 +39,4 @@ Your saved settings are in `Ashita\config\addons\TantaSuite`.
 
 ## Before you update XI Forever
 
-Update and Repair in the XI Forever launcher move the game to its newest version. This TantaSuite installs on v0.5.0 only. Go back first, then update the game.
+Update and Repair in the XI Forever launcher move the game to its newest version. This TantaSuite is for v0.5.0 and v0.5.7 (TO CONFIRM) only. If you move from v0.5.0 to v0.5.7, back up the database of your game first: my Rollback takes back only what TantaSuite changed, not the update of XI Forever. How to do it, step by step, is on the page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of the TantaSuite wiki (not public yet).

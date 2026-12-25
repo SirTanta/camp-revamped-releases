@@ -111,10 +111,11 @@ The puller also reports in your chat, with its name in front: "pulling Mandragor
 
 - **Nothing is pulled.** A new camp is paused. Press **Start**. With **You** as puller, you bring the monsters.
 - **Healers do not cure between fights.** With Camp alone this is expected. They rest instead.
-- **A Classic mate does not stay.** Only New mates can hold a camp.
+- **A Classic mate does not stay.** Only New mates can hold a camp. On v0.5.7 every mate is a New one.
+- **The puller runs to a monster high up and comes back without it.** Nobody can climb there. Choose other monsters under **What to pull**, or move the camp.
 - **Mates act strangely with a camp.** Do not use the game's own `!squad camp` at the same time.
 - **The setup says "Close the game first" or "Close the game server first".** Close what it names. Nothing was changed.
-- **The setup says this XI Forever is another version.** Camp is made for v0.5.0.
+- **The setup says this XI Forever is another version.** This Camp is for v0.5.0 and v0.5.7 (TO CONFIRM).
 
 ## Report a problem
 

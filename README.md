@@ -2,9 +2,9 @@
 
 **Pick a spot. Your mates hold it, pull, fight and rest.**
 
-A free, unofficial add-on of TantaSuite for **XI Forever Offline v0.5.0**. Version 0.1.8, an alpha. The download is not public yet.
+A free, unofficial add-on of TantaSuite for XI Forever Offline **v0.5.0** and **v0.5.7 (TO CONFIRM)**. Version 0.1.8, an alpha. The download is not public yet.
 
-> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.8, was tested outside the game only, in part on a test server.
+> **This is an alpha.** I have used an earlier test build in my own game. This version, 0.1.8, was tested outside the game only, in part on a test server. That was on v0.5.0. On v0.5.7 only offline tests were run.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](docs/media/camp-evening.gif)
 
@@ -32,9 +32,9 @@ Every button and window, each with a moving picture: [the wiki](https://github.c
 
 ## What you need
 
-- XI Forever Offline v0.5.0, both the game and the server, on Windows. The setup does not install on another version.
-- TantaSuite 0.1.7. This add-on is a tab in its window and does not run without it.
-- New squad mates.
+- XI Forever Offline v0.5.0 or v0.5.7 (TO CONFIRM), the game and the server in the same version, on Windows. The setup does not install on another version.
+- TantaSuite (version TO CONFIRM). This add-on is a tab in its window and does not run without it.
+- New squad mates. On v0.5.7 every mate is a New one.
 
 ## Install
 
@@ -48,6 +48,10 @@ Keep the unpacked folder: the way back is in its setup.
 
 More: [Install](https://github.com/SirTanta/camp-revamped-releases/wiki/Install).
 
+New to it? [One fight at a camp](https://github.com/SirTanta/camp-revamped-releases/wiki/Using-it), in five steps.
+
+If you move from v0.5.0 to v0.5.7, back up the database of your game first: my Rollback takes back only what TantaSuite changed, not the update of XI Forever. How to do it, step by step, is on the page [Install](https://github.com/SirTanta/tantasuite-releases/wiki/Install) of the TantaSuite wiki (not public yet).
+
 ## Take it back
 
 - **In the game:** type `/suite safe`. Every add-on is unloaded and your mates go back to XI Forever.
@@ -56,9 +60,10 @@ More: [Install](https://github.com/SirTanta/camp-revamped-releases/wiki/Install)
 
 ## Known limits
 
-- Only **New** mates can hold a camp. A Classic mate keeps XI Forever's own play, and the tab says so.
+- Only **New** mates can hold a camp. On v0.5.0 a Classic mate keeps XI Forever's own play, and the tab says so. On v0.5.7 every mate is a New one.
 - With Camp alone your healers cure in a fight only. Between fights they rest.
 - Do not use the game's own `!squad camp` at the same time.
+- A puller can still run to a monster on a ledge that nobody can climb to, and then gives up. XI Forever's own camps skip such a monster on v0.5.7.
 - Your ticks under What to pull belong to the camp. **Camp off**, or changing area, clears them.
 - A press right after a login can come too late. Press it again.
 - Not there yet: the Valor page bonus, a chosen opener spell, the tank in the middle, Utsusemi before a pull.
@@ -100,6 +105,6 @@ I am SirTanta. It is not made or supported by the XI Forever team or by Square E
 
 The camp itself is the work of the XI Forever team, lifted from the Squads of XI Forever Offline v0.5.0. Thank you to them, and to Phoenix and LandSandBoat, on which their server stands.
 
-**The source code** of this release is in the file `TantaSuite-0.1.7-source.zip`, beside the download, in the [release of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
+**The source code** of this release is in the source ZIP (file name TO CONFIRM), beside the download, in the [release of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases) (not public yet). It is under the GPL-3.0, like the release itself.
 
 Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project. The full text is in [LICENSE](LICENSE), the credits are in [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md).

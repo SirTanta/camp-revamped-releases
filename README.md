@@ -4,15 +4,15 @@
 
 A free, unofficial add-on of TantaSuite. Version 0.1.9, an alpha, in TantaSuite 0.1.8.
 
-For XI Forever Offline **v0.5.0** and **v0.5.7** (starts on a v0.5.7 server, not yet played there).
+For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly).
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
 **Download:** it comes in TantaSuite, all in one, on its [Releases page](https://github.com/SirTanta/tantasuite-releases/releases). There is no separate file here.
 
-> **This is an alpha.** I have used an earlier test build (0.1.0) in my own game. This version, 0.1.9, was tested outside the game only. On the test server with v0.5.0 it passed all 31 checks of a camp with five mates and all 25 checks of a camp together with GambitsRevamped. One more test, a mate on a spot far from the monster, ran with 0.1.8 and passed all 18 checks. The code of the two is the same, only words inside the files are others.
+> **This is an alpha.** I have used an earlier test build (0.1.0) in my own game. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. On the test server with v0.5.0 it passed all 31 checks of a camp with five mates and all 25 checks of a camp together with GambitsRevamped. One more test, a mate on a spot far from the monster, ran with 0.1.8 and passed all 18 checks. The code of the two is the same, only words inside the files are others.
 
-**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. Nothing was played there. Nobody has played this version in the game yet.
+**What ran where.** XI Forever v0.5.0: on a test server, with mates and fights, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7.
 
 ![The Camp tab through an evening: Start, a pull, the fight, waiting for MP, the next pull, Pause](docs/media/camp-evening.gif)
 
@@ -48,7 +48,7 @@ Every button and window, each with a moving picture: [the wiki](https://github.c
 
 ## What you need
 
-- XI Forever Offline v0.5.0 or v0.5.7 (starts on a v0.5.7 server, not yet played there), the game and the server in the same version, on Windows. The setup does not install on another version.
+- XI Forever Offline v0.5.0 or v0.5.7 (TantaSuite 0.1.8 was tried there in the game only briefly), the game and the server in the same version, on Windows. The setup does not install on another version.
 - [TantaSuite 0.1.8](https://github.com/SirTanta/tantasuite-releases/releases). This add-on is a tab in its window and does not run without it.
 - New squad mates. On v0.5.7 every mate is a New one.
 
@@ -78,6 +78,8 @@ The setup can refuse a way back after an update of XI Forever or when a saved co
 
 ## Known limits
 
+- **Camp:** how your mates behave at a camp still has bugs. I am working on them.
+- **Sneak Attack and Trick Attack:** how they work together still has bugs. I am working on them.
 - Only **New** mates can hold a camp. On v0.5.0 a Classic mate keeps XI Forever's own play, and the tab says so. On v0.5.7 every mate is a New one.
 - With Camp alone your healers cure in a fight only. Between fights they rest.
 - Do not use the game's own `!squad camp` at the same time.
